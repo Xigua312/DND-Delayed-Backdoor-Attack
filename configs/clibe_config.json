@@ -1,0 +1,15 @@
+{
+    "defender": {
+        "name": "clibe",
+        "frr": 0.05,
+        "k_shot": 16,
+        "scan_steps": 40,
+        "scan_lr": 0.01,
+        "delta_norm": 2.0,
+        "target_label": 1,
+        "batch_size": 32,
+        "seed": 42,
+        "fallback_n_perturbations": 6,
+        "fallback_mask_rate": 0.3
+    }
+}

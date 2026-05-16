@@ -1,0 +1,10 @@
+{
+    "defender": {
+        "name": "xgraad",
+        "frr": 0.05,
+        "batch_size": 8,
+        "seed": 42,
+        "disable_dnd": true,
+        "exclude_stopwords": true
+    }
+}

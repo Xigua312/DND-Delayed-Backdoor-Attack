@@ -1,0 +1,11 @@
+{
+    "defender": {
+        "name": "nete",
+        "frr": 0.05,
+        "n_perturbations": 8,
+        "mask_rate": 0.3,
+        "perturbation": "mask",
+        "batch_size": 32,
+        "seed": 42
+    }
+}

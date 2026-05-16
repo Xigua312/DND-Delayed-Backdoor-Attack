@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Experiment outputs
+results/
+models/
+logs/
+wandb/
+refine-logs/
+
+# Local datasets and archives
+datasets/Toxic/
+datasets/SentimentAnalysis/
+datasets/TextClassification/
+datasets/NLI/
+datasets/Spam/
+datasets/*.zip
+datasets/**/*.zip
+
+# Hugging Face / model caches
+.cache/
+hf_cache/
+transformers_cache/
+
+# Generated artifacts
+*.log
+*.tmp
+*.pdf
+*.png
+*.csv
+!docs/**/*.png
